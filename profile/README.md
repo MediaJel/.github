@@ -8,7 +8,7 @@ Our work covers cross-platform event tracking, attribution, campaign and DSP int
 
 - **[MediaJel Tracker](https://github.com/MediaJel/mediajel-tracker):** Universal e-commerce and advertising tracking with 40+ integrations, privacy controls, and an interactive Snowplow Micro training environment.
 - **[AI PR Review](https://github.com/MediaJel/ai-pr-review):** Reusable agentic pull-request reviews using your existing AI coding subscription.
-- **[Engineering Notes](https://mediajel.github.io/med-relations/):** Implementation notes, product releases, and lessons from our engineering team.
+- **[Engineering Notes](https://mediajel.github.io/med-relations/#section-notes):** Implementation notes, product releases, and lessons from our engineering team.
 
 ## What we work on
 
