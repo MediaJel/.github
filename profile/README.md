@@ -1,4 +1,4 @@
-![MediaJel Engineering — the systems behind compliant, measurable advertising](../assets/org-hero.png)
+![MediaJel Engineering — advertising infrastructure agencies can build on](../assets/org-hero.png)
 
 <div align="center">
   <a href="#featured-systems">Featured systems</a> ·
@@ -8,11 +8,13 @@
 
 ## What we build
 
-**Advertising infrastructure.** Campaign orchestration, DSP integrations, audience activation, and programmatic advertising systems.
+**Channel Partner Platform.** White-label reporting, agency onboarding, multi-tenant workflows, and branded client experiences.
 
-**Data and attribution.** Cross-platform event collection, privacy-conscious measurement, and high-volume data pipelines.
+**Campaign Intelligence.** Campaign validation, drift detection, pacing, operational guardrails, and optimization.
 
-**Developer experience.** Interactive training, validation infrastructure, CI automation, and AI-assisted engineering tools.
+**Data and Attribution.** Commerce connectors, first-party ingestion, identity-safe customer journeys, and transparent measurement.
+
+**Developer Platform.** API access, SDKs, embeddable widgets, integration tools, and engineering automation.
 
 ## Featured systems
 
