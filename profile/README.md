@@ -18,7 +18,11 @@
 
 ## Featured systems
 
-![MediaJel Universal Tracker, AI PR Review, and Engineering Notes](../assets/featured-systems.png)
+![MediaJel Reporting Widgets, Universal Tracker, AI PR Review, and Engineering Notes](../assets/featured-systems.png)
+
+**Reporting Widgets** — Embeddable, themeable KPIs, charts, and breakdowns for agencies and their clients.
+
+[Repository](https://github.com/MediaJel/ad-reporting-widgets) · [Live agency demo](https://mediajel.github.io/ad-reporting-widgets/) · [Launch article](https://mediajel.github.io/med-relations/#section-notes)
 
 **MediaJel Tracker** — Universal event tracking with 40+ integrations and real-pipeline validation.
 
@@ -34,6 +38,7 @@
 
 ## From the engineering team
 
+- **[White-Label Reporting in Five Minutes](https://mediajel.github.io/med-relations/#section-notes):** introducing Reporting Widgets with a typed provider, six themes, and a live agency demo.
 - **[Teaching Tracker Integrations with Snowplow Micro](https://mediajel.github.io/med-relations/#section-notes):** validating real tracker code against a local collector and event schemas.
 - **[Privacy and compliance architecture](https://github.com/MediaJel/mediajel-tracker#privacy--compliance):** opt-out-first event collection with GPC and DNT controls.
 - **[AI PR Review reviews itself](https://github.com/MediaJel/ai-pr-review/pull/1):** a live example of agentic review, including findings and fixes.
