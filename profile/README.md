@@ -38,7 +38,7 @@ Advertiser and Publisher use the [MediaJel Tracker](https://github.com/MediaJel/
 
 ![MediaJel Reporting Widgets, Universal Tracker, AI PR Review, and Engineering Notes](../assets/featured-systems.png)
 
-**Managed Display for Agencies** — White-label client experiences, MediaJel-managed display through our DSP, and view-through attribution for channel partners.
+**Managed Display for Agencies** — White-label client experiences, compliance-aware managed display through our DSP, and view-through attribution for channel partners serving regulated businesses.
 
 [Explore the partner platform](https://mediajel.github.io/channel-partner-landing/) · [Repository](https://github.com/MediaJel/channel-partner-landing)
 
