@@ -3,13 +3,14 @@
 <div align="center">
   <a href="#attention-signals">Attention Signals</a> ·
   <a href="#featured-systems">Featured systems</a> ·
+  <a href="https://mediajel.github.io/channel-partner-landing/">For agencies &amp; partners</a> ·
   <a href="https://mediajel.github.io/med-relations/#section-notes">Engineering notes</a> ·
   <a href="https://www.mediajel.com">MediaJel.com</a>
 </div>
 
 ## What we build
 
-**Channel Partner Platform.** White-label reporting, agency onboarding, multi-tenant workflows, and branded client experiences.
+**Channel Partner Platform.** White-label reporting, agency onboarding, multi-tenant workflows, and branded client experiences. [Explore the partner platform](https://mediajel.github.io/channel-partner-landing/).
 
 **Campaign Intelligence.** Campaign validation, drift detection, pacing, operational guardrails, and optimization.
 
@@ -36,6 +37,10 @@ Advertiser and Publisher use the [MediaJel Tracker](https://github.com/MediaJel/
 ## Featured systems
 
 ![MediaJel Reporting Widgets, Universal Tracker, AI PR Review, and Engineering Notes](../assets/featured-systems.png)
+
+**Managed Display for Agencies** — White-label advertising infrastructure, campaign intelligence, and Attention Signals measurement for channel partners.
+
+[Explore the partner platform](https://mediajel.github.io/channel-partner-landing/) · [Repository](https://github.com/MediaJel/channel-partner-landing)
 
 **Reporting Widgets** — Embeddable, themeable KPIs, charts, and breakdowns for agencies and their clients.
 
