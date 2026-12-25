@@ -1,7 +1,7 @@
 ![MediaJel Engineering — advertising infrastructure agencies can build on](../assets/org-hero.png)
 
 <div align="center">
-  <a href="#attention-signals">Attention Signals</a> ·
+  <a href="#what-we-build">What we build</a> ·
   <a href="#featured-systems">Featured systems</a> ·
   <a href="https://mediajel.github.io/channel-partner-landing/">For agencies &amp; partners</a> ·
   <a href="https://mediajel.github.io/med-relations/#section-notes">Engineering notes</a> ·
@@ -14,25 +14,9 @@
 
 **Campaign Intelligence.** Campaign validation, drift detection, pacing, operational guardrails, and optimization.
 
-**Attention Signals and Attribution.** Commerce connectors, first-party ingestion, identity-safe customer journeys, and transparent measurement.
+**Data and Attribution.** Commerce connectors, first-party ingestion, identity-safe customer journeys, and transparent measurement.
 
 **Developer Platform.** API access, SDKs, embeddable widgets, integration tools, and engineering automation.
-
-## Attention Signals
-
-**Attention is only useful when it leads to an outcome.** Attention Signals connects advertising and content exposure to the customer activity that follows.
-
-![Attention Signals — Advertiser and Publisher powered by MediaJel impression and site tracking; Walk-ins and Demographics powered by partner geospatial data](../assets/attention-signals.png)
-
-**Advertiser.** Attribution for brands running campaigns through their own DSP. The MediaJel impression tag captures ad delivery and campaign metadata; the site pixel captures sessions, sign-ups, transactions, and revenue. One instrumentation foundation connects ad exposure to downstream KPIs.
-
-**Publisher.** Site-to-site attribution for media owners. Tracking on publisher properties measures content engagement; tracking on advertiser properties captures customer outcomes. This shows which articles, pages, and audiences contributed to conversions.
-
-**Walk-ins.** Campaign-to-store measurement using device IDs from MediaJel-served impressions, polygons around store locations, and partner geospatial observations.
-
-**Demographics.** Audience profiles for device lists or geographic polygons over a configurable time window, powered by partner location and demographic data.
-
-Advertiser and Publisher use the [MediaJel Tracker](https://github.com/MediaJel/mediajel-tracker) and Snowplow event pipeline. Walk-ins and Demographics use campaign audiences, geometries, and partner data.
 
 ## Featured systems
 
