@@ -4,6 +4,7 @@
   <a href="#marketing-for-regulated-industries">What we do</a> ·
   <a href="#our-approach">Our approach</a> ·
   <a href="#beyond-programmatic">Beyond programmatic</a> ·
+  <a href="#datajel">DataJel</a> ·
   <a href="#open-engineering">Open engineering</a> ·
   <a href="https://mediajel.github.io/med-relations/#section-notes">Engineering notes</a> ·
   <a href="https://www.mediajel.com">MediaJel.com</a>
@@ -42,6 +43,20 @@
 **Custom technology.** Tools, integrations, dashboards, and automation designed around your customers, workflows, and specialized requirements.
 
 **One hands-on team.** We bring the right combination of marketing, data, and engineering to the problem in front of you, using every appropriate capability at our disposal.
+
+## DataJel
+
+**Connect POS activity to the customer story behind it.** DataJel turns transactions into practical customer analytics and transparent marketing attribution.
+
+![DataJel connects POS transactions to new, returning, and winback customer analytics and transparent attribution](../assets/datajel.png)
+
+**POS integration.** Bring transaction and customer activity into the same measurement workflow as your marketing.
+
+**New, returning, and winbacks.** Distinguish first-time buyers from repeat customers, identify lapsed customers who return, and understand how marketing reaches each group.
+
+**Customer analytics.** Explore purchase patterns, customer segments, and changes in behavior over time.
+
+**Transparent attribution.** Connect marketing touchpoints to POS outcomes while keeping the customer journey and attribution path visible for your team to inspect.
 
 ## Open engineering
 
