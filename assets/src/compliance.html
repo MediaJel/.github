@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MediaJel — Compliance built for regulated marketing</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; width: 1600px; height: 400px; overflow: hidden; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #090e1a; color: #f8fafc; }
+  .hero { position: relative; width: 100%; height: 100%; overflow: hidden; background: radial-gradient(ellipse at 82% 18%, rgba(134,239,172,.13), transparent 43%), radial-gradient(ellipse at 32% 110%, rgba(56,189,248,.10), transparent 48%), #090e1a; }
+  .hero::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(148,163,184,.25) 1px, transparent 1px); background-size: 25px 25px; opacity: .2; mask-image: linear-gradient(90deg, transparent, #000 72%); }
+  .brand { position: absolute; z-index: 2; left: 58px; top: 34px; display: flex; align-items: center; gap: 20px; }
+  .brand img { width: 164px; height: auto; }
+  .product { padding-left: 20px; border-left: 1px solid rgba(148,163,184,.28); color: #86efac; font-size: 13px; font-weight: 750; letter-spacing: 2.2px; }
+  .copy { position: absolute; z-index: 2; left: 58px; top: 112px; width: 720px; }
+  .eyebrow { margin-bottom: 15px; color: #a5b4fc; font-size: 12px; font-weight: 700; letter-spacing: 1.7px; text-transform: uppercase; }
+  h1 { margin: 0; font-size: 45px; line-height: 1.07; letter-spacing: -1.9px; font-weight: 750; }
+  h1 span { color: #86efac; }
+  .sub { margin-top: 16px; width: 675px; color: #aab7cf; font-size: 17px; line-height: 1.5; }
+  .stack { position: absolute; z-index: 2; left: 58px; bottom: 28px; color: #71809e; font-size: 12px; letter-spacing: .3px; }
+  .panel { position: absolute; z-index: 2; right: 56px; top: 42px; width: 700px; height: 316px; padding: 22px 26px; border: 1px solid rgba(134,239,172,.22); border-radius: 18px; background: rgba(12,20,34,.91); box-shadow: 0 28px 70px rgba(0,0,0,.4), inset 0 1px rgba(255,255,255,.03); }
+  .panel-title { display: flex; justify-content: space-between; color: #7d8aa5; font-size: 11px; font-weight: 700; letter-spacing: 1.35px; text-transform: uppercase; }
+  .live { color: #86efac; }
+  .checks { display: grid; gap: 8px; margin-top: 14px; }
+  .check { display: grid; grid-template-columns: 30px 1fr auto; align-items: center; height: 42px; padding: 5px 11px; border: 1px solid rgba(148,163,184,.13); border-radius: 9px; background: rgba(30,41,59,.5); }
+  .icon { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; background: rgba(134,239,172,.08); color: #86efac; font-size: 12px; }
+  .check strong { display: block; color: #e2e8f0; font-size: 12px; font-weight: 650; }
+  .check span { display: block; margin-top: 2px; color: #7d8aa5; font-size: 10px; }
+  .status { color: #86efac; font-size: 9px; font-weight: 700; letter-spacing: .9px; }
+  .evidence { margin-top: 12px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 8px; background: rgba(134,239,172,.055); color: #8fa0bd; font-size: 11px; }
+  .evidence strong { color: #d9f99d; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="brand"><img src="../brand/mediajel-wordmark-white.svg" alt="MediaJel"><div class="product">COMPLIANCE</div></div>
+  <div class="copy">
+    <div class="eyebrow">Regulated marketing / Built for the stakes</div>
+    <h1>Advertise with confidence.<br><span>Stay ahead of change.</span></h1>
+    <div class="sub">Navigate changing laws, advertising policies, and privacy requirements with hands-on guidance and compliance built into the marketing workflow.</div>
+  </div>
+  <div class="stack">Versioned policies · Publish gates · Content checks · Privacy controls · Audit trails</div>
+  <div class="panel">
+    <div class="panel-title"><span>Compliance / inside the workflow</span><span class="live">● Ready for change</span></div>
+    <div class="checks">
+      <div class="check"><div class="icon">01</div><div><strong>Versioned policy</strong><span>State-specific requirements</span></div><div class="status">VERSIONED</div></div>
+      <div class="check"><div class="icon">02</div><div><strong>Publish gate</strong><span>License and age requirements</span></div><div class="status">CHECKED</div></div>
+      <div class="check"><div class="icon">03</div><div><strong>Content policy</strong><span>Claims, CTAs, and platform rules</span></div><div class="status">FLAGGED</div></div>
+      <div class="check"><div class="icon">04</div><div><strong>Privacy gate</strong><span>GPC and DNT before collection</span></div><div class="status">ENFORCED</div></div>
+    </div>
+    <div class="evidence"><strong>Policy history + publish-time attestations</strong>&nbsp;· an inspectable record</div>
+  </div>
+</div>
+</body>
+</html>

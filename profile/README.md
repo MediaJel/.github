@@ -3,6 +3,7 @@
 <div align="center">
   <a href="#marketing-for-regulated-industries">What we do</a> ·
   <a href="#our-approach">Our approach</a> ·
+  <a href="#compliance-built-for-the-stakes">Compliance</a> ·
   <a href="#beyond-programmatic">Beyond programmatic</a> ·
   <a href="#datajel">DataJel</a> ·
   <a href="#open-engineering">Open engineering</a> ·
@@ -32,6 +33,20 @@
 
 **Stay hands-on.** We remain involved as questions change, new data becomes available, and your marketing needs grow.
 
+## Compliance built for the stakes
+
+**We help regulated companies advertise, stay compliant, and adapt as the rules change.** MediaJel combines hands-on guidance with technology that puts policy checks, privacy controls, and audit trails inside the marketing workflow—so compliance becomes part of how you stay in business.
+
+![MediaJel compliance workflows include versioned policies, publish gates, content checks, privacy controls, and audit trails](../assets/compliance.png)
+
+**Versioned policies for changing rules.** State-specific requirements are maintained as versioned policies, creating a structured source of truth as regulations evolve.
+
+**Guardrails before content goes live.** Publishing workflows surface license requirements, age-gate attestations, and audience-composition warnings; content workflows check restricted language, health claims, CTAs, and platform policies.
+
+**Privacy before collection.** Opt-out-first tracking honors GPC and DNT before network activity or storage, filters sensitive form fields, and supports downstream suppression requests.
+
+**A record your team can inspect.** Policy versions and publish-time attestations preserve what changed, what was confirmed, and when.
+
 ## Beyond programmatic
 
 **The needs of a regulated business do not stop at programmatic. We bring engineering, measurement, and hands-on assistance to the broader marketing operation.**
@@ -46,7 +61,7 @@
 
 ## DataJel
 
-**Connect POS activity to the customer story behind it.** DataJel turns transactions into practical customer analytics and transparent marketing attribution.
+**DataJel is a customer lifecycle analytics platform for cannabis dispensaries.** It connects POS transactions and marketing activity so teams can understand acquisition, retention, customer value, and what drove each outcome.
 
 ![DataJel connects POS transactions to new, returning, and winback customer analytics and transparent attribution](../assets/datajel.png)
 
@@ -54,9 +69,9 @@
 
 **New, returning, and winbacks.** Distinguish first-time buyers from repeat customers, identify lapsed customers who return, and understand how marketing reaches each group.
 
-**Customer analytics.** Explore purchase patterns, customer segments, and changes in behavior over time.
+**Customer lifecycle analytics.** Explore customer lifetime value, retention, audience segments, purchase patterns, and changes in behavior over time.
 
-**Transparent attribution.** Connect marketing touchpoints to POS outcomes while keeping the customer journey and attribution path visible for your team to inspect.
+**Transparent attribution and performance analysis.** Connect marketing touchpoints to POS outcomes, analyze ROAS and campaign incrementality, and keep the customer journey and attribution path visible for your team to inspect.
 
 ## Open engineering
 
