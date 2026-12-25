@@ -1,38 +1,48 @@
-![MediaJel Engineering — advertising infrastructure agencies can build on](../assets/org-hero.png)
+![MediaJel — marketing, customer insight, and attribution for regulated industries](../assets/org-hero.png)
 
 <div align="center">
-  <a href="#what-we-build">What we build</a> ·
-  <a href="#featured-systems">Featured systems</a> ·
-  <a href="https://mediajel.github.io/channel-partner-landing/">For agencies &amp; partners</a> ·
+  <a href="#marketing-for-regulated-industries">What we do</a> ·
+  <a href="#our-approach">Our approach</a> ·
+  <a href="#open-engineering">Open engineering</a> ·
   <a href="https://mediajel.github.io/med-relations/#section-notes">Engineering notes</a> ·
   <a href="https://www.mediajel.com">MediaJel.com</a>
 </div>
 
-## What we build
+## Marketing for regulated industries
 
-**Channel Partner Platform.** White-label reporting, agency onboarding, multi-tenant workflows, and branded client experiences. [Explore the partner platform](https://mediajel.github.io/channel-partner-landing/).
+**MediaJel helps cannabis and other regulated brands succeed with white-glove marketing, deep customer insight, and compliance-aware attribution.**
 
-**Campaign Intelligence.** Campaign validation, drift detection, pacing, operational guardrails, and optimization.
+**Cannabis-native expertise.** We understand the customer behavior, advertising constraints, and operational questions that make cannabis marketing different.
 
-**Data and Attribution.** Commerce connectors, first-party ingestion, identity-safe customer journeys, and transparent measurement.
+**White-glove partnership.** Hands-on marketing strategy, measurement design, implementation guidance, and ongoing support from people who take the time to understand your business.
 
-**Developer Platform.** API access, SDKs, embeddable widgets, integration tools, and engineering automation.
+**Compliance-aware measurement.** Privacy-conscious data collection and transparent reporting designed for the realities of regulated operations.
 
-## Featured systems
+**Attribution with context.** Connect campaigns and customer activity to visits, sign-ups, purchases, and revenue—with the journey behind each outcome still visible.
 
-![MediaJel Reporting Widgets, Universal Tracker, AI PR Review, and Engineering Notes](../assets/featured-systems.png)
+## Our approach
 
-**Managed Display for Agencies** — White-label client experiences, compliance-aware managed display through our DSP, and view-through attribution for channel partners serving regulated businesses.
+**Start with the marketing question.** We shape measurement around the decisions you need to make, the outcomes that matter, and the way your team actually works.
 
-[Explore the partner platform](https://mediajel.github.io/channel-partner-landing/) · [Repository](https://github.com/MediaJel/channel-partner-landing)
+**Connect the customer journey.** Bring media exposure, site activity, commerce data, and customer outcomes into one understandable view.
 
-**Reporting Widgets** — Embeddable, themeable KPIs, charts, and breakdowns for agencies and their clients.
+**Turn evidence into action.** See which campaigns, content, and customer paths contribute to meaningful results, then use that insight to decide what comes next.
 
-[Repository](https://github.com/MediaJel/ad-reporting-widgets) · [Live agency demo](https://mediajel.github.io/ad-reporting-widgets/) · [Launch article](https://mediajel.github.io/med-relations/#section-notes)
+**Stay hands-on.** We remain involved as questions change, new data becomes available, and your marketing needs grow.
 
-**MediaJel Tracker** — Universal event tracking with 40+ integrations and real-pipeline validation.
+## Open engineering
+
+Tools and technical notes from the systems behind our measurement work.
+
+![MediaJel Tracker, Reporting Widgets, AI PR Review, and Engineering Notes](../assets/featured-systems.png)
+
+**MediaJel Tracker** — Privacy-conscious event tracking with 40+ integrations and real-pipeline validation.
 
 [Repository](https://github.com/MediaJel/mediajel-tracker) · [Watch demo](https://github.com/MediaJel/mediajel-tracker/blob/staging/docs/images/snowplow-micro-demo.webm)
+
+**Reporting Widgets** — Embeddable KPIs, charts, and breakdowns for clear performance and attribution reporting.
+
+[Repository](https://github.com/MediaJel/ad-reporting-widgets) · [Reporting demo](https://mediajel.github.io/ad-reporting-widgets/) · [Technical notes](https://mediajel.github.io/med-relations/#section-notes)
 
 **AI PR Review** — Agentic pull-request reviews using an existing AI coding subscription.
 
@@ -44,22 +54,23 @@
 
 ## From the engineering team
 
-- **[White-Label Reporting in Five Minutes](https://mediajel.github.io/med-relations/#section-notes):** introducing Reporting Widgets with a typed provider, six themes, and a live agency demo.
 - **[Teaching Tracker Integrations with Snowplow Micro](https://mediajel.github.io/med-relations/#section-notes):** validating real tracker code against a local collector and event schemas.
 - **[Privacy and compliance architecture](https://github.com/MediaJel/mediajel-tracker#privacy--compliance):** opt-out-first event collection with GPC and DNT controls.
 - **[AI PR Review reviews itself](https://github.com/MediaJel/ai-pr-review/pull/1):** a live example of agentic review, including findings and fixes.
 
 ## How we work
 
+**Partnership over handoffs.** Clear communication, hands-on guidance, and measurement shaped around your business.
+
 **Privacy by design.** Privacy controls belong in the event path from the start.
 
-**Real systems over simulations.** Our examples run against real collectors, schemas, workflows, and validation checks.
+**Evidence over assumptions.** Keep the customer journey and the reasoning behind attribution visible.
 
-**Useful engineering compounds.** We build integrations, tools, and documentation that make the next implementation faster.
+**Real systems over simulations.** Our examples run against real collectors, schemas, workflows, and validation checks.
 
 ---
 
 <div align="center">
-  <strong>Explore the projects, run the examples, and tell us what you build.</strong><br>
-  Thoughtful issues, reproduction cases, and contributions are welcome.
+  <strong>Marketing clarity. Deep insight. Hands-on partnership.</strong><br>
+  <a href="https://www.mediajel.com">Learn more at MediaJel.com</a>
 </div>
