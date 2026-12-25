@@ -3,6 +3,7 @@
 <div align="center">
   <a href="#marketing-for-regulated-industries">What we do</a> ·
   <a href="#our-approach">Our approach</a> ·
+  <a href="#beyond-programmatic">Beyond programmatic</a> ·
   <a href="#open-engineering">Open engineering</a> ·
   <a href="https://mediajel.github.io/med-relations/#section-notes">Engineering notes</a> ·
   <a href="https://www.mediajel.com">MediaJel.com</a>
@@ -29,6 +30,18 @@
 **Turn evidence into action.** See which campaigns, content, and customer paths contribute to meaningful results, then use that insight to decide what comes next.
 
 **Stay hands-on.** We remain involved as questions change, new data becomes available, and your marketing needs grow.
+
+## Beyond programmatic
+
+**The needs of a regulated business do not stop at programmatic. We bring engineering, measurement, and hands-on assistance to the broader marketing operation.**
+
+**Paid search and SEO.** Support for search campaigns, organic visibility, landing-page measurement, and the customer journeys that follow.
+
+**Meta, X, and paid social.** Hands-on assistance with social campaigns, tracking, and measurement within each platform’s capabilities and rules.
+
+**Custom technology.** Tools, integrations, dashboards, and automation designed around your customers, workflows, and specialized requirements.
+
+**One hands-on team.** We bring the right combination of marketing, data, and engineering to the problem in front of you, using every appropriate capability at our disposal.
 
 ## Open engineering
 
