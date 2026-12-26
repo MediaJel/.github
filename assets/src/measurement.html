@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MediaJel — Transparent measurement and custom audiences</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; width: 1600px; height: 400px; overflow: hidden; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #090e1a; color: #f8fafc; }
+  .hero { position: relative; width: 100%; height: 100%; overflow: hidden; background: radial-gradient(ellipse at 80% 20%, rgba(6,182,212,.16), transparent 43%), radial-gradient(ellipse at 35% 110%, rgba(124,58,237,.12), transparent 48%), #090e1a; }
+  .hero::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(148,163,184,.25) 1px, transparent 1px); background-size: 25px 25px; opacity: .2; mask-image: linear-gradient(90deg, transparent, #000 72%); }
+  .brand { position: absolute; z-index: 2; left: 58px; top: 34px; display: flex; align-items: center; gap: 20px; }
+  .brand img { width: 164px; height: auto; }
+  .product { padding-left: 20px; border-left: 1px solid rgba(148,163,184,.28); color: #67e8f9; font-size: 13px; font-weight: 750; letter-spacing: 1.8px; }
+  .copy { position: absolute; z-index: 2; left: 58px; top: 112px; width: 720px; }
+  .eyebrow { margin-bottom: 15px; color: #a5b4fc; font-size: 12px; font-weight: 700; letter-spacing: 1.7px; text-transform: uppercase; }
+  h1 { margin: 0; font-size: 46px; line-height: 1.07; letter-spacing: -1.9px; font-weight: 750; }
+  h1 span { color: #67e8f9; }
+  .sub { margin-top: 16px; width: 675px; color: #aab7cf; font-size: 17px; line-height: 1.5; }
+  .stack { position: absolute; z-index: 2; left: 58px; bottom: 28px; color: #71809e; font-size: 12px; letter-spacing: .35px; }
+  .panel { position: absolute; z-index: 2; right: 56px; top: 42px; width: 700px; height: 316px; padding: 23px 26px; border: 1px solid rgba(103,232,249,.23); border-radius: 18px; background: rgba(12,20,34,.9); box-shadow: 0 28px 70px rgba(0,0,0,.4), inset 0 1px rgba(255,255,255,.03); }
+  .panel-title { display: flex; justify-content: space-between; color: #7d8aa5; font-size: 11px; font-weight: 700; letter-spacing: 1.35px; text-transform: uppercase; }
+  .live { color: #5eead4; }
+  .journey { display: flex; align-items: center; gap: 9px; margin-top: 23px; }
+  .step { flex: 1; min-height: 70px; padding: 13px 11px; border: 1px solid rgba(148,163,184,.15); border-radius: 10px; background: rgba(30,41,59,.55); }
+  .step strong { display: block; color: #e2e8f0; font-size: 13px; font-weight: 650; }
+  .step span { display: block; margin-top: 6px; color: #71809e; font-size: 9px; line-height: 1.35; text-transform: uppercase; letter-spacing: .45px; }
+  .arrow { color: #67e8f9; font-size: 16px; }
+  .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 19px; }
+  .metric { min-height: 72px; padding: 13px 14px; border-radius: 10px; background: rgba(15,32,46,.8); border: 1px solid rgba(103,232,249,.13); }
+  .metric:nth-child(2) { background: rgba(24,32,56,.75); border-color: rgba(129,140,248,.18); }
+  .metric:nth-child(3) { background: rgba(42,28,54,.65); border-color: rgba(192,132,252,.18); }
+  .metric strong { color: #67e8f9; font-size: 12px; font-weight: 650; }
+  .metric:nth-child(2) strong { color: #a5b4fc; }
+  .metric:nth-child(3) strong { color: #d8b4fe; }
+  .metric span { display: block; margin-top: 6px; color: #8fa0bd; font-size: 10px; line-height: 1.35; }
+  .evidence { margin-top: 16px; padding: 11px 14px; border-radius: 9px; background: rgba(6,182,212,.055); color: #8fa0bd; font-size: 11px; text-align: center; }
+  .evidence strong { color: #e2e8f0; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="brand"><img src="../brand/mediajel-wordmark-white.svg" alt="MediaJel"><div class="product">TRANSPARENT MEASUREMENT</div></div>
+  <div class="copy">
+    <div class="eyebrow">Custom audiences / Clear evidence</div>
+    <h1>See the journey.<br><span>Trust the outcome.</span></h1>
+    <div class="sub">Connect custom audiences and campaign exposure to customer activity, purchases, and value—with attribution your team can inspect.</div>
+  </div>
+  <div class="stack">Custom audiences · Transparent attribution · Custom dashboards · Customer value</div>
+  <div class="panel">
+    <div class="panel-title"><span>Evidence chain / built around your business</span><span class="live">● Journey visible</span></div>
+    <div class="journey">
+      <div class="step"><strong>Audience</strong><span>Location + device activity</span></div><div class="arrow">→</div>
+      <div class="step"><strong>Exposure</strong><span>Media + search</span></div><div class="arrow">→</div>
+      <div class="step"><strong>Activity</strong><span>Site + store</span></div><div class="arrow">→</div>
+      <div class="step"><strong>Outcomes</strong><span>Purchase + value</span></div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><strong>Custom audiences</strong><span>Reach built around place, behavior, and market</span></div>
+      <div class="metric"><strong>Transparent attribution</strong><span>Customer journeys and outcome paths your team can inspect</span></div>
+      <div class="metric"><strong>Custom dashboards</strong><span>The KPIs, views, and answers your business needs</span></div>
+    </div>
+    <div class="evidence"><strong>Evidence over assumptions</strong> · see what happened, understand why, decide what comes next</div>
+  </div>
+</div>
+</body>
+</html>

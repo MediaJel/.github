@@ -1,81 +1,96 @@
-![MediaJel — marketing, customer insight, and attribution for regulated industries](../assets/org-hero.png)
+![MediaJel — the growth partner for regulated brands](../assets/org-hero.png)
 
 <div align="center">
-  <a href="#marketing-for-regulated-industries">What we do</a> ·
-  <a href="#our-approach">Our approach</a> ·
-  <a href="#compliance-built-for-the-stakes">Compliance</a> ·
-  <a href="#beyond-programmatic">Beyond programmatic</a> ·
+  <a href="#marketing-for-regulated-brands">Why MediaJel</a> ·
+  <a href="#one-partner-every-growth-lever">Services</a> ·
+  <a href="#see-the-journey-trust-the-outcome">Measurement</a> ·
   <a href="#datajel">DataJel</a> ·
+  <a href="#compliance-built-for-the-stakes">Compliance</a> ·
   <a href="#open-engineering">Open engineering</a> ·
-  <a href="https://mediajel.github.io/med-relations/#section-notes">Engineering notes</a> ·
   <a href="https://www.mediajel.com">MediaJel.com</a>
 </div>
 
-## Marketing for regulated industries
+## Marketing for regulated brands
 
-**MediaJel helps cannabis and other regulated brands succeed with white-glove marketing, deep customer insight, and compliance-aware attribution.**
+**MediaJel helps advertisers in cannabis and other regulated markets grow through hands-on marketing management, deep customer insight, and clear evidence of performance.**
 
-**Cannabis-native expertise.** We understand the customer behavior, advertising constraints, and operational questions that make cannabis marketing different.
+**Cannabis-born expertise.** We built our approach around the customer behavior, advertising constraints, and operational realities of cannabis. We bring that same specialized approach to alcohol, gambling and gaming, tobacco, and other regulated industries.
 
-**White-glove partnership.** Hands-on marketing strategy, measurement design, implementation guidance, and ongoing support from people who take the time to understand your business.
+**One accountable team.** Strategy, execution, measurement, and optimization stay connected, with people who take the time to understand your business and remain involved as your needs change.
 
-**Compliance-aware measurement.** Privacy-conscious data collection and transparent reporting designed for the realities of regulated operations.
+**Growth with clarity.** Custom audiences, transparent attribution, and reporting shaped around your business help you understand what happened, why it matters, and what to do next.
 
-**Attribution with context.** Connect campaigns and customer activity to visits, sign-ups, purchases, and revenue—with the journey behind each outcome still visible.
+## One partner. Every growth lever.
 
-## Our approach
+**MediaJel brings the essential pieces of regulated marketing together in one hands-on partnership.** We shape the channel mix around your customers, your market, and the outcomes your team needs to deliver.
 
-**Start with the marketing question.** We shape measurement around the decisions you need to make, the outcomes that matter, and the way your team actually works.
+![MediaJel full-service marketing across programmatic display, paid search, SEO, and creative services](../assets/services.png)
 
-**Connect the customer journey.** Bring media exposure, site activity, commerce data, and customer outcomes into one understandable view.
+**Programmatic display.** Build custom audiences, activate campaigns, and optimize performance with regulated-market expertise.
 
-**Turn evidence into action.** See which campaigns, content, and customer paths contribute to meaningful results, then use that insight to decide what comes next.
+**Paid search.** Capture high-intent demand and connect search campaigns to the customer journeys and conversions that follow.
 
-**Stay hands-on.** We remain involved as questions change, new data becomes available, and your marketing needs grow.
+**SEO.** Strengthen organic visibility through technical foundations, useful content, landing-page measurement, and ongoing improvement.
+
+**Creative services.** Develop campaign creative and landing experiences around your brand, customers, and market requirements.
+
+**Built around your business.** Paid social, integrations, automation, and custom technology can extend the plan when they serve your goals and fit platform and market rules.
+
+## See the journey. Trust the outcome.
+
+**Your reporting should answer more than whether an ad ran.** MediaJel connects the audience, customer journey, and business outcome so your team can see what happened and decide what to do next.
+
+![MediaJel connects custom audiences and campaign exposure to customer activity, purchases, value, and transparent attribution](../assets/measurement.png)
+
+**Custom audiences.** Create audiences from location-based device activity and shape campaigns around the places, behaviors, and customer opportunities that matter.
+
+**Transparent attribution.** Follow marketing touchpoints through visits, sign-ups, purchases, and revenue while keeping the customer journey and attribution path visible for your team to inspect.
+
+**Custom dashboards.** Bring KPIs, customer segments, and performance views into reporting designed around your team's questions and operating rhythm.
+
+**Evidence-led optimization.** Use customer and campaign evidence to refine audiences, creative, spend, and the next marketing decision.
+
+## DataJel
+
+**DataJel is MediaJel's POS-connected customer lifecycle analytics platform for cannabis dispensaries.** It brings transactions and marketing activity together so teams can understand acquisition, retention, customer value, and what drove each outcome.
+
+![DataJel connects POS transactions to new, returning, and winback customer analytics and transparent attribution](../assets/datajel.png)
+
+**New customers.** Identify first-time buyers and understand how marketing contributes to acquisition.
+
+**Returning customers.** Analyze repeat purchases, retention, customer lifetime value, and changes in behavior over time.
+
+**Winbacks.** Identify lapsed customers who return and understand the marketing that helped re-engage them.
+
+**Transparent attribution and performance analysis.** Connect marketing touchpoints to POS outcomes, analyze ROAS and campaign incrementality, and keep the attribution path visible for your team to inspect.
 
 ## Compliance built for the stakes
 
-**We help regulated companies advertise, stay compliant, and adapt as the rules change.** MediaJel combines hands-on guidance with technology that puts policy checks, privacy controls, and audit trails inside the marketing workflow—so compliance becomes part of how you stay in business.
+**We help regulated companies advertise, stay compliant, and adapt as the rules change.** MediaJel combines hands-on guidance with technology that brings policy checks, privacy controls, and reviewable records into the marketing workflow.
 
 ![MediaJel compliance workflows include versioned policies, publish gates, content checks, privacy controls, and audit trails](../assets/compliance.png)
 
-**Versioned policies for changing rules.** State-specific requirements are maintained as versioned policies, creating a structured source of truth as regulations evolve.
+**Market-aware guidance.** Navigate changing laws, advertising policies, and platform requirements with a team that understands regulated operations.
 
-**Guardrails before content goes live.** Publishing workflows surface license requirements, age-gate attestations, and audience-composition warnings; content workflows check restricted language, health claims, CTAs, and platform policies.
+**Guardrails inside the workflow.** Versioned policies, publish gates, and content checks surface license, age, claims, CTA, and platform requirements before activation.
 
 **Privacy before collection.** Opt-out-first tracking honors GPC and DNT before network activity or storage, filters sensitive form fields, and supports downstream suppression requests.
 
 **A record your team can inspect.** Policy versions and publish-time attestations preserve what changed, what was confirmed, and when.
 
-## Beyond programmatic
+## How we work
 
-**The needs of a regulated business do not stop at programmatic. We bring engineering, measurement, and hands-on assistance to the broader marketing operation.**
+**Understand.** Start with your business goals, customers, market constraints, and the decisions your team needs to make.
 
-**Paid search and SEO.** Support for search campaigns, organic visibility, landing-page measurement, and the customer journeys that follow.
+**Launch.** Bring strategy, audiences, media, search, creative, and measurement together in a connected plan.
 
-**Meta, X, and paid social.** Hands-on assistance with social campaigns, tracking, and measurement within each platform’s capabilities and rules.
+**Measure.** Connect campaign activity to customer behavior and business outcomes with reporting your team can understand and inspect.
 
-**Custom technology.** Tools, integrations, dashboards, and automation designed around your customers, workflows, and specialized requirements.
-
-**One hands-on team.** We bring the right combination of marketing, data, and engineering to the problem in front of you, using every appropriate capability at our disposal.
-
-## DataJel
-
-**DataJel is a customer lifecycle analytics platform for cannabis dispensaries.** It connects POS transactions and marketing activity so teams can understand acquisition, retention, customer value, and what drove each outcome.
-
-![DataJel connects POS transactions to new, returning, and winback customer analytics and transparent attribution](../assets/datajel.png)
-
-**POS integration.** Bring transaction and customer activity into the same measurement workflow as your marketing.
-
-**New, returning, and winbacks.** Distinguish first-time buyers from repeat customers, identify lapsed customers who return, and understand how marketing reaches each group.
-
-**Customer lifecycle analytics.** Explore customer lifetime value, retention, audience segments, purchase patterns, and changes in behavior over time.
-
-**Transparent attribution and performance analysis.** Connect marketing touchpoints to POS outcomes, analyze ROAS and campaign incrementality, and keep the customer journey and attribution path visible for your team to inspect.
+**Optimize.** Stay hands-on, refine the work as evidence develops, and adapt as your market and marketing needs change.
 
 ## Open engineering
 
-Tools and technical notes from the systems behind our measurement work.
+MediaJel's engineering team builds the systems behind our measurement, reporting, and regulated-marketing workflows. Explore the tools and technical notes that support the work.
 
 ![MediaJel Tracker, Reporting Widgets, AI PR Review, and Engineering Notes](../assets/featured-systems.png)
 
@@ -91,29 +106,13 @@ Tools and technical notes from the systems behind our measurement work.
 
 [Repository](https://github.com/MediaJel/ai-pr-review) · [See a real review](https://github.com/MediaJel/ai-pr-review/pull/1)
 
-**Engineering Notes** — Implementation patterns, architecture, and lessons from our team.
+**Engineering Notes** — Implementation patterns, architecture, privacy engineering, and lessons from our team.
 
 [Read the journal](https://mediajel.github.io/med-relations/#section-notes) · [Repository](https://github.com/MediaJel/med-relations)
-
-## From the engineering team
-
-- **[Teaching Tracker Integrations with Snowplow Micro](https://mediajel.github.io/med-relations/#section-notes):** validating real tracker code against a local collector and event schemas.
-- **[Privacy and compliance architecture](https://github.com/MediaJel/mediajel-tracker#privacy--compliance):** opt-out-first event collection with GPC and DNT controls.
-- **[AI PR Review reviews itself](https://github.com/MediaJel/ai-pr-review/pull/1):** a live example of agentic review, including findings and fixes.
-
-## How we work
-
-**Partnership over handoffs.** Clear communication, hands-on guidance, and measurement shaped around your business.
-
-**Privacy by design.** Privacy controls belong in the event path from the start.
-
-**Evidence over assumptions.** Keep the customer journey and the reasoning behind attribution visible.
-
-**Real systems over simulations.** Our examples run against real collectors, schemas, workflows, and validation checks.
 
 ---
 
 <div align="center">
-  <strong>Marketing clarity. Deep insight. Hands-on partnership.</strong><br>
-  <a href="https://www.mediajel.com">Learn more at MediaJel.com</a>
+  <strong>Regulated growth. Clear evidence. One accountable team.</strong><br>
+  <a href="https://www.mediajel.com">Grow with MediaJel</a>
 </div>

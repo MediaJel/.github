@@ -2,37 +2,36 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>MediaJel — Marketing for Regulated Industries</title>
+<title>MediaJel — The Growth Partner for Regulated Brands</title>
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; width: 1600px; height: 420px; overflow: hidden; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #090e1a; color: #f8fafc; }
   .hero { position: relative; width: 100%; height: 100%; overflow: hidden; background: radial-gradient(ellipse at 82% 20%, rgba(124,58,237,.20), transparent 40%), radial-gradient(ellipse at 40% 100%, rgba(6,182,212,.10), transparent 40%), #090e1a; }
   .hero::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(148,163,184,.28) 1px, transparent 1px); background-size: 25px 25px; opacity: .22; mask-image: linear-gradient(90deg, transparent, #000 70%); }
-  .brand { position: absolute; z-index: 2; left: 64px; top: 38px; display: flex; align-items: center; gap: 13px; }
-  .brand img { width: 176px; height: auto; }
-  .brand-text { font-size: 14px; font-weight: 700; letter-spacing: 2.2px; }
-  .brand-text span { color: #7d8aa5; font-weight: 500; }
-  .copy { position: absolute; z-index: 2; left: 64px; top: 108px; width: 745px; }
+  .brand { position: absolute; z-index: 2; left: 64px; top: 38px; }
+  .brand img { display: block; width: 176px; height: auto; }
+  .copy { position: absolute; z-index: 2; left: 64px; top: 108px; width: 765px; }
   .eyebrow { margin-bottom: 17px; color: #a5b4fc; font-size: 12px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; }
-  h1 { margin: 0; font-size: 48px; line-height: 1.06; letter-spacing: -2.1px; font-weight: 750; }
+  h1 { margin: 0; font-size: 46px; line-height: 1.06; letter-spacing: -2px; font-weight: 750; }
   h1 span { color: #67e8f9; }
-  .sub { margin-top: 18px; width: 680px; color: #aab7cf; font-size: 18px; line-height: 1.45; }
-  .stack { position: absolute; z-index: 2; left: 64px; bottom: 30px; color: #71809e; font-size: 13px; letter-spacing: .35px; }
+  .sub { margin-top: 18px; width: 700px; color: #aab7cf; font-size: 17px; line-height: 1.45; }
+  .stack { position: absolute; z-index: 2; left: 64px; bottom: 30px; color: #71809e; font-size: 12px; letter-spacing: .3px; }
   .panel { position: absolute; z-index: 2; right: 58px; top: 55px; width: 655px; height: 312px; padding: 25px 28px; border: 1px solid rgba(129,140,248,.27); border-radius: 18px; background: rgba(12,20,38,.88); box-shadow: 0 30px 80px rgba(0,0,0,.42), inset 0 1px rgba(255,255,255,.03); }
   .panel-title { display: flex; justify-content: space-between; color: #7d8aa5; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
   .live { color: #86efac; }
   .flow { position: relative; height: 142px; margin-top: 23px; }
-  .line { position: absolute; left: 65px; right: 65px; top: 51px; height: 2px; background: linear-gradient(90deg, #38bdf8, #818cf8, #a78bfa); opacity: .7; }
+  .line { position: absolute; left: 65px; right: 65px; top: 51px; height: 2px; background: linear-gradient(90deg, #38bdf8, #818cf8, #a78bfa, #86efac); opacity: .7; }
   .nodes { position: relative; display: flex; justify-content: space-between; }
-  .node { width: 128px; text-align: center; }
+  .node { width: 132px; text-align: center; }
   .node-icon { display: grid; place-items: center; width: 68px; height: 68px; margin: 0 auto 12px; border: 1px solid rgba(125,211,252,.38); border-radius: 17px; background: #111d34; color: #7dd3fc; font-size: 20px; font-weight: 700; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+  .node:nth-child(2) .node-icon { color: #a5b4fc; border-color: rgba(165,180,252,.4); }
   .node:nth-child(3) .node-icon { color: #c4b5fd; border-color: rgba(196,181,253,.4); }
   .node:nth-child(4) .node-icon { color: #86efac; border-color: rgba(134,239,172,.4); }
   .node-name { color: #e2e8f0; font-size: 13px; font-weight: 600; }
   .node-sub { margin-top: 4px; color: #71809e; font-size: 10px; text-transform: uppercase; letter-spacing: .6px; }
   .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 13px; }
   .metric { padding: 12px 14px; border-radius: 10px; background: rgba(30,41,59,.6); border: 1px solid rgba(148,163,184,.12); }
-  .metric strong { color: #f1f5f9; font-size: 16px; }
+  .metric strong { color: #f1f5f9; font-size: 15px; }
   .metric span { display: block; margin-top: 3px; color: #8fa0bd; font-size: 10px; }
 </style>
 </head>
@@ -40,27 +39,27 @@
 <div class="hero">
   <div class="brand"><img src="../brand/mediajel-wordmark-white.svg" alt="MediaJel"></div>
   <div class="copy">
-    <div class="eyebrow">White-glove marketing / Cannabis-native expertise</div>
-    <h1>Marketing for<br><span>regulated industries.</span></h1>
-    <div class="sub">MediaJel helps cannabis and regulated brands understand their customers, measure what works, and grow through hands-on service and compliance-aware attribution.</div>
+    <div class="eyebrow">Cannabis-born / Regulated-market expertise</div>
+    <h1>The growth partner for<br><span>regulated brands.</span></h1>
+    <div class="sub">MediaJel plans, executes, and measures marketing across programmatic, paid search, SEO, and creative—with hands-on service and transparent attribution.</div>
   </div>
-  <div class="stack">Cannabis · Regulated industries · Marketing insight · Attribution</div>
+  <div class="stack">Cannabis · Alcohol · Gambling &amp; Gaming · Tobacco · Emerging regulated markets</div>
   <div class="panel">
-    <div class="panel-title"><span>Customer journey / clear evidence</span><span class="live">● Compliance-aware</span></div>
+    <div class="panel-title"><span>Your growth / one accountable team</span><span class="live">● Strategy to outcome</span></div>
     <div class="flow">
       <div class="line"></div>
       <div class="nodes">
-        <div class="node"><div class="node-icon">01</div><div class="node-name">Campaign activity</div><div class="node-sub">Capture</div></div>
-        <div class="node"><div class="node-icon">02</div><div class="node-name">Customer journey</div><div class="node-sub">Connect</div></div>
-        <div class="node"><div class="node-icon">03</div><div class="node-name">Attribution</div><div class="node-sub">Explain</div></div>
-        <div class="node"><div class="node-icon">04</div><div class="node-name">Clear next steps</div><div class="node-sub">Act</div></div>
+        <div class="node"><div class="node-icon">01</div><div class="node-name">Business goals</div><div class="node-sub">Understand</div></div>
+        <div class="node"><div class="node-icon">02</div><div class="node-name">Custom audiences</div><div class="node-sub">Reach</div></div>
+        <div class="node"><div class="node-icon">03</div><div class="node-name">Connected campaigns</div><div class="node-sub">Activate</div></div>
+        <div class="node"><div class="node-icon">04</div><div class="node-name">Customer outcomes</div><div class="node-sub">Grow</div></div>
       </div>
     </div>
     <div class="metrics">
-      <div class="metric"><strong>Marketing</strong><span>regulated expertise</span></div>
-      <div class="metric"><strong>Cannabis</strong><span>native knowledge</span></div>
-      <div class="metric"><strong>White-glove</strong><span>hands-on service</span></div>
-      <div class="metric"><strong>Outcomes</strong><span>measured clearly</span></div>
+      <div class="metric"><strong>Cannabis-born</strong><span>specialized expertise</span></div>
+      <div class="metric"><strong>Full-service</strong><span>connected execution</span></div>
+      <div class="metric"><strong>White-glove</strong><span>hands-on partnership</span></div>
+      <div class="metric"><strong>Transparent</strong><span>evidence to action</span></div>
     </div>
   </div>
 </div>
